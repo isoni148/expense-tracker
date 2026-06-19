@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Expense Tracker</h1>
+
+<input type="text" id="expenseName" placeholder="Expense Name">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<button onclick="addExpense()">
+    Add Expense
+</button>
+
+<h3 id="totalExpense">
+    Total Expense: 0
+</h3>
+
+<table border="1">
+
+    <thead>
+        <tr>
+            <th>Expense Name</th>
+            <th>Amount</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody id="expenseTable">
+
+    </tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
